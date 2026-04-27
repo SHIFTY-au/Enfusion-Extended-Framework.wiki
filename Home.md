@@ -24,6 +24,7 @@ Each module is independent. Add only what your mission needs.
 | [Hunter](Module-Hunter) | Spawns AI groups that continuously hunt players across the map, with configurable spawn behaviour, waypoint tracking, and split-group handling. |
 | [Injury on Spawn](Module-Injury-On-Spawn) | Applies random crash-survival injuries to players when they spawn, simulating a downed aircraft or vehicle scenario. |
 | [Patrol](Module-Patrol) | Places AI groups in a defined zone that continuously patrol with randomised waypoints, and with speed and formation settings. |
+| [Helicopter Control](Module-Helicopter-Control-Component) | Adds helicopter waypoint flight with smooth approach, configurable landing behaviour, and a controlled physics handoff for natural touchdown. |
 
 ---
 
