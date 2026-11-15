@@ -1,4 +1,4 @@
-<img width="1600" height="656" alt="Checkpoint module overview" src="https://raw.githubusercontent.com/wiki/SHIFTY-au/Enfusion-Extended-Framework/images/CheckpointImage.png" />
+<img width="1600" height="456" alt="Checkpoint module overview" src="https://raw.githubusercontent.com/wiki/SHIFTY-au/Enfusion-Extended-Framework/images/CheckpointImage.png" />
 
 # Module — Checkpoint
 
