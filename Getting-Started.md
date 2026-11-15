@@ -148,3 +148,4 @@ With your world set up you can now add EEF modules to your mission. Each module 
 | [Hunter](Module-Hunter) | Spawns AI groups that continuously hunt players across the map, with configurable spawn behaviour, waypoint tracking, and split-group handling |
 | [Injury on Spawn](Module-Injury-On-Spawn) | Applies random crash-survival injuries to players when they spawn, simulating a downed aircraft or vehicle scenario |
 | [Patrol](Module-Patrol) | Places AI groups in a defined zone that continuously patrol with randomised waypoints, speed, and formation settings |
+| [Checkpoint](Module-Checkpoint) | Turns a road into a vehicle checkpoint where civilian traffic queues at a roadblock and players clear or detain each car, with contraband, runners and hostile crews to keep them honest. |

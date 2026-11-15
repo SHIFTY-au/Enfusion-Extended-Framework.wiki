@@ -25,6 +25,7 @@ Each module is independent. Add only what your mission needs.
 | [Injury on Spawn](Module-Injury-On-Spawn) | Applies random crash-survival injuries to players when they spawn, simulating a downed aircraft or vehicle scenario. |
 | [Patrol](Module-Patrol) | Places AI groups in a defined zone that continuously patrol with randomised waypoints, and with speed and formation settings. |
 | [Helicopter Control](Module-Helicopter-Control-Component) | Adds helicopter waypoint flight with smooth approach, configurable landing behaviour, and a controlled physics handoff for natural touchdown. |
+| [Checkpoint](Module-Checkpoint) | Turns a road into a vehicle checkpoint where civilian traffic queues at a roadblock and players clear or detain each car, with contraband, runners and hostile crews to keep them honest. |
 
 ---
 
